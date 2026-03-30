@@ -1,0 +1,16 @@
+{
+  "title": "The Invisible Man",
+  "shortTitle": "The Invisible Man",
+  "author": "H. G. Wells",
+  "year": 1897,
+  "source": "https://standardebooks.org/ebooks/h-g-wells/the-invisible-man",
+  "words": 48767,
+  "pulpDate": null,
+  "repo": "https://github.com/JohnQPulp/TheInvisibleMan",
+  "links": {
+    "Goodreads": "https://www.goodreads.com/book/show/17184.The_Invisible_Man",
+    "Wikipedia": "https://en.wikipedia.org/wiki/The_Invisible_Man"
+  },
+  "blurb": "foo",
+  "blurb2": "bar"
+}
