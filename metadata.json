@@ -7,10 +7,9 @@
   "words": 48767,
   "pulpDate": null,
   "repo": "https://github.com/JohnQPulp/TheInvisibleMan",
-  "links": {
-    "Goodreads": "https://www.goodreads.com/book/show/17184.The_Invisible_Man",
-    "Wikipedia": "https://en.wikipedia.org/wiki/The_Invisible_Man"
-  },
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Invisible_Man",
   "blurb": "foo",
-  "blurb2": "bar"
+  "blurb2": "bar",
+  "useAvif": true,
+  "authorWidth": null
 }
